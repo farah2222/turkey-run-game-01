@@ -1,8 +1,8 @@
 # Gobble Dash — The Great Turkey Escape
 
-[![make.fun](https://img.shields.io/badge/make.fun-bounty-orange)](https://make.fun/bounty/turkey-run-game-01)
-[![turkey-run-game-01](https://img.shields.io/badge/competition-turkey--run--game--01-brown)](https://make.fun/bounty/turkey-run-game-01)
-[![license](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+[![make.fun · turkey-run-game-01](https://make.fun/badge/turkey-run-game-01.svg)](https://make.fun/bounty/turkey-run-game-01?utm_source=github&utm_medium=readme&utm_campaign=turkey-run-game-01)
+[![rank](https://make.fun/badge/turkey-run-game-01/farah2222/turkey-run-game-01/rank.svg)](https://make.fun/bounty/turkey-run-game-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=turkey-run-game-01)
+[![reward](https://make.fun/badge/turkey-run-game-01/farah2222/turkey-run-game-01/reward.svg)](https://make.fun/bounty/turkey-run-game-01?utm_source=github&utm_medium=readme&utm_campaign=turkey-run-game-01)
 
 A [make.fun](https://make.fun/bounty/turkey-run-game-01) entry for **turkey-run-game-01** — *Make the best turkey escape game*.
 
